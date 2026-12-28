@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN" data-theme="system">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="吴家锦 Jiajin Wu 的个人主页：实物重建、仿真资产生成、机器人操作测试与多模态数据生产。"><meta name="theme-color" content="#fcfcfd"><title>吴家锦 · Jiajin Wu</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=1c56c732b9"><script src="app.js?v=1283835773" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="吴家锦 Jiajin Wu 的个人主页：实物重建、仿真资产生成、机器人操作测试与多模态数据生产。"><meta name="theme-color" content="#fcfcfd"><title>吴家锦 · Jiajin Wu</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=cf23ab3d90"><script src="app.js?v=6429d25fff" defer></script></head>
 <body><a class="skip-link" href="#main">跳到正文</a>
 <header class="site-header"><div class="header-inner"><nav aria-label="页面导航"><a href="#about" aria-current="location">关于</a><a href="#education">教育</a><a href="#experience">经历</a><a href="#publications">论文</a><a href="#skills">技能</a></nav><div class="theme-picker" role="group" aria-label="页面主题"><button type="button" data-theme-choice="system" aria-label="跟随系统主题" aria-pressed="true" title="跟随系统"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button><button type="button" data-theme-choice="light" aria-label="浅色主题" aria-pressed="false" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button type="button" data-theme-choice="dark" aria-label="深色主题" aria-pressed="false" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></button></div></div></header>
 <main id="main" class="page">
@@ -88,16 +88,16 @@
   <article class="project-row" id="skydive">
     <div class="project-visual gallery">
       <div class="video-shell">
-        <video id="video-skydive" muted playsinline controls preload="none" poster="assets/media/skydive-success.jpg" aria-label="AX211 拣货入筐 · 加速回放 0:42" src="assets/media/skydive-success.mp4"></video>
+        <video id="video-skydive" muted playsinline controls preload="none" poster="assets/media/skydive-console.jpg" aria-label="AX211 控制台 · 拣货速览 0:42" src="assets/media/skydive-console.mp4"></video>
         <span class="media-kind">Skydive 录屏</span>
       </div>
       <div class="media-caption">
-        <span>AX211 拣货入筐 · 加速回放 0:42</span>
-        <button type="button" data-expand="video-skydive" aria-label="放大 AX211 拣货入筐 · 加速回放 0:42">放大 ↗</button>
+        <span>AX211 控制台 · 拣货速览 0:42</span>
+        <button type="button" data-expand="video-skydive" aria-label="放大 AX211 控制台 · 拣货速览 0:42">放大 ↗</button>
       </div>
       <div class="media-options" role="group" aria-label="Skydive 拣货演示切换">
-        <button type="button" data-media="skydive-success" aria-pressed="true">速览</button>
-        <button type="button" data-media="skydive-full" aria-pressed="false">全程</button>
+        <button type="button" data-media="skydive-console" aria-pressed="true">速览</button>
+        <button type="button" data-media="skydive-console-full" aria-pressed="false">全程</button>
         <button type="button" data-media="three-views" aria-pressed="false">三视角</button>
         <button type="button" data-media="wrist-view" aria-pressed="false">左腕</button>
         <button type="button" data-media="warehouse-items" aria-pressed="false">商品</button>
@@ -113,8 +113,8 @@
       </ul>
       <p class="tech">Skydive · AX211 · PhysX</p>
       <details><summary>控制方式与视野测量 <span aria-hidden="true">＋</span></summary>
-        <p>控制台支持画面点选、航点和代码控制。点选时，PhysX 通过射线查询把像素坐标转换为场景坐标。三路相机同屏显示，便于对照商品、夹爪和篮筐的位置。</p>
-        <p>我将夹爪的三维模型投影到左腕相机的图像平面，按投影面积计算遮挡比例。「全程」保留了这次成功拣货的原速画面，约在 3 分 59 秒时可以看到夹爪松开。「商品」和「货架」展示团队根据实拍资料重建的模型与场景。</p>
+        <p>录屏左侧显示机器人相机画面，右侧显示 Skydive 对底盘、机械臂和夹爪的操作，底部显示执行状态。控制台支持画面点选、航点和代码控制。点选时，PhysX 通过射线查询把像素坐标转换为场景坐标。三路相机同屏显示，便于对照商品、夹爪和篮筐的位置。</p>
+        <p>我将夹爪的三维模型投影到左腕相机的图像平面，按投影面积计算遮挡比例。「全程」保留了这次成功拣货的原速画面，约在 4 分钟处可以看到夹爪松开。「商品」和「货架」展示团队根据实拍资料重建的模型与场景。</p>
       </details>
     </div>
   </article>

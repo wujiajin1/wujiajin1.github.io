@@ -228,7 +228,7 @@ dialog #dialog-image {width: 100%;max-height: 72dvh;object-fit: contain;backgrou
 }
 
 #skydive .media-options { gap: 4px; }
-#skydive .video-shell { aspect-ratio: 16 / 9; }
+#skydive .video-shell { aspect-ratio: 1920 / 1204; }
 @media (max-width: 370px), (min-width: 721px) and (max-width: 950px) {
   #skydive .media-options { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
