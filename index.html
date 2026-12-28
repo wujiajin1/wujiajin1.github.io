@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="system">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="吴家锦 Jiajin Wu 的个人主页：实物重建、仿真资产生成、机器人操作测试与多模态数据生产。"><meta name="theme-color" content="#fcfcfd"><title>吴家锦 · Jiajin Wu</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=1c56c732b9"><script src="app.js?v=1283835773" defer></script></head>
+<body><a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header"><div class="header-inner"><nav aria-label="页面导航"><a href="#about" aria-current="location">关于</a><a href="#education">教育</a><a href="#experience">经历</a><a href="#publications">论文</a><a href="#skills">技能</a></nav><div class="theme-picker" role="group" aria-label="页面主题"><button type="button" data-theme-choice="system" aria-label="跟随系统主题" aria-pressed="true" title="跟随系统"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button><button type="button" data-theme-choice="light" aria-label="浅色主题" aria-pressed="false" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button type="button" data-theme-choice="dark" aria-label="深色主题" aria-pressed="false" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></button></div></div></header>
+<main id="main" class="page">
+<section id="about" class="about" aria-labelledby="name"><div class="bio"><h1 id="name">Jiajin Wu <span>吴家锦</span></h1><p class="tagline">Robotics Simulation Engineer</p><p>你好，我是吴家锦，在机科未来担任机器人仿真算法工程师，主要做仿真资产重建和具身模型训练数据生成。</p><p>训练具身模型需要覆盖多种场景和任务的高质量数据。真机采集成本高，互联网视频也需要大量筛选、清洗和标注。如果任务对机器人型号、物体或标注有特定要求，现有的公开数据往往难以直接使用。</p>
+<p>因此，我希望把场景搭建、任务执行和数据标注自动化，用仿真为 WAM、VLA 等具身模型批量生成高保真的多模态训练数据。</p>
+<p>我用<a href="#photo-to-sim">实物照片重建仿真资产</a>，通过拉抽屉和抓取饮料瓶等测试，检查模型的接触和运动是否符合预期。我还搭建了 <a href="#simatlas">SimAtlas 仿真资产库</a>，并用 <a href="#skydive">Skydive</a> 控制机器人在仿真前置仓中完成拣货。</p>
+<p>我用 Agent Harness 串联场景生成、任务构建与策略执行，在多个仿真平台上生成过 Scene Flow 和 Object Flow 数据。为提高画面的真实感，我将 3DGS 重建的场景接入 Isaac Sim，也尝试用 Cosmos 等模型把仿真视频转换成接近实拍效果的视频。</p>
+<p>我还为配备夹爪或灵巧手的机械臂以及特种机器人训练过强化学习策略，做过运动规划与控制、机器人基准任务数据采集和仿真遥操作。</p><div class="contact-links"><a href="mailto:wujiajin9988@163.com">wujiajin9988@163.com</a><span aria-hidden="true">/</span><a href="assets/Wu-Jiajin-Resume.pdf?v=29bd087e596b" download="吴家锦-机器人仿真算法工程师-简历.pdf">简历 PDF ↗</a></div></div><figure class="portrait"><img src="assets/portrait.jpg" width="202" height="270" alt="吴家锦的个人照片"><figcaption>吴家锦 / Jiajin Wu</figcaption></figure></section>
+<section id="education" class="section" aria-labelledby="education-title"><h2 id="education-title">Education <span>教育背景</span></h2><div class="timeline"><article><div class="organization-mark school-mark"><img src="assets/logos/cuhk-shenzhen.png" width="126" height="100" alt="香港中文大学（深圳）校徽"></div><div><h3>香港中文大学（深圳）</h3><p>人工智能与机器人 · 硕士</p></div><time>2023.09 — 2025.07</time></article><article><div class="organization-mark school-mark"><img src="assets/logos/uic.jpg" width="180" height="180" alt="UIC 联合国际学院校徽"></div><div><h3>北京师范大学—香港浸会大学联合国际学院</h3><p>数据科学 · 学士</p></div><time>2019.09 — 2023.06</time></article></div></section>
+<section id="experience" class="section" aria-labelledby="experience-title"><h2 id="experience-title">Experience <span>工作经历</span></h2>
+<section class="company" id="roboscience" aria-labelledby="roboscience-title"><div class="company-header"><div class="organization-mark brand-wordmark"><img src="assets/logos/roboscience.png" class="" alt="RoboScience 机科未来标志" decoding="async"></div><div><h3 id="roboscience-title">机科未来</h3><p class="company-role">机器人仿真算法工程师</p></div><time>2025.08 — 至今</time></div>
+<div class="company-body">
+  <div class="project-index" role="navigation" aria-label="机科未来项目">
+    <a href="#photo-to-sim">实物重建</a>
+    <a href="#simatlas">资产库与场景</a>
+    <a href="#skydive">Skydive 拣货</a>
+    <a href="#flow">三维运动数据</a>
+    <a href="#agents">Agent Harness</a>
+    <a href="#sim2real">视频合成</a>
+    <a href="#goal-rl">强化学习</a>
+  </div>
+  <article class="project-row" id="photo-to-sim">
+    <div class="project-visual gallery">
+      <div class="video-shell">
+        <video id="video-photo-to-sim" muted playsinline controls preload="none" hidden></video>
+        <img class="gallery-image" loading="lazy" src="assets/media/drawer-open.jpg" alt="抽屉与旋钮锁 · 打开状态">
+        <span class="media-kind">模型渲染</span>
+      </div>
+      <div class="media-caption">
+        <span>抽屉与旋钮锁 · 打开状态</span>
+        <button type="button" data-expand="video-photo-to-sim" aria-label="放大抽屉与旋钮锁 · 打开状态">放大 ↗</button>
+      </div>
+      <div class="media-options" role="group" aria-label="仿真资产生成演示切换">
+        <button type="button" data-media="drawer-open" aria-pressed="true">抽屉模型</button>
+        <button type="button" data-media="drawer-test" aria-pressed="false">拉动对照</button>
+        <button type="button" data-media="bottle-model" aria-pressed="false">瓶身重建</button>
+        <button type="button" data-media="bottle-test" aria-pressed="false">抓瓶测试</button>
+      </div>
+    </div>
+    <div class="project-text">
+      <div class="project-title"><h4>从实物照片生成可交互的仿真资产</h4><span>Photo-to-Sim</span></div>
+      <p>我搭建了一套从实物照片生成 USD 仿真资产的框架。Agent 根据多视角照片和实测尺寸分部件建模。我用同一视角的实拍图与渲染图校对外形和材质，再配置关节与碰撞体，在 Isaac Sim 中测试抓取和开合。</p>
+      <ul>
+        <li>我用 4 张照片和面板尺寸重建了带锁抽屉。直接驱动滑轨时，抽屉能打开。改用双指夹具从正面拉旋钮时，抽屉却纹丝不动。</li>
+        <li>射线检测显示，首次碰撞点比旋钮拨片的可见表面深 6&nbsp;mm。检查发现，拨片缺少碰撞体。我只修复了这一处，沿原轨迹复测，抽屉位移从 <strong>0 mm 增至约 230 mm</strong>。</li>
+      </ul>
+      <p class="tech">USD / USDZ · Isaac Sim · PhysX</p>
+      <details><summary>抽屉和饮料瓶的验证方法 <span aria-hidden="true">＋</span></summary>
+        <p><strong>抽屉</strong>　我固定双指夹具的起始位置和拉动轨迹，比较原模型、完整修复版和仅补拨片碰撞体的版本。后两版都能拉开抽屉，两侧指垫在外拉阶段的 1,344 个仿真步中始终与拨片接触。「拉动对照」按 PhysX 记录的位移回放。</p>
+        <p><strong>饮料瓶</strong>　我用 PiPER 抓取瓶身和瓶颈，在两处都测试了基准位置及偏移 ±5&nbsp;mm 的位置。TripoSR 单图重建模型通过了 3 次瓶颈抬升测试，3 次瓶身测试均失败。基于多视角照片和实测尺寸建模的两个版本均通过了全部 6 次测试。</p>
+      </details>
+    </div>
+  </article>
+  <article class="project-row" id="simatlas">
+    <div class="project-visual gallery">
+      <div class="video-shell">
+        <video id="video-simatlas" muted playsinline controls preload="none" hidden></video>
+        <img class="gallery-image" loading="lazy" src="assets/media/robolab-scenes.jpg" alt="RoboLab · 四项单臂操作任务">
+        <span class="media-kind">场景渲染</span>
+      </div>
+      <div class="media-caption">
+        <span>RoboLab · 四项单臂操作任务</span>
+        <button type="button" data-expand="video-simatlas" aria-label="放大RoboLab · 四项单臂操作任务">放大 ↗</button>
+      </div>
+      <div class="media-options" role="group" aria-label="资产库与场景演示切换">
+        <button type="button" data-media="robolab-scenes" aria-pressed="true">任务场景</button>
+        <button type="button" data-media="catalog-materials" aria-pressed="false">材质对照</button>
+        <button type="button" data-media="robolab-test" aria-pressed="false">物理测试</button>
+      </div>
+    </div>
+    <div class="project-text">
+      <div class="project-title"><h4>SimAtlas 仿真资产库与 RoboLab 场景生成</h4><span>资产管理与复用</span></div>
+      <p>我搭建了 SimAtlas，整合了 23 个资产库的 <strong>56,443 条记录</strong>，统一了模型检索、预览和下载方式。使用者可以在浏览器中拖动关节检查活动范围，选定模型后连同网格和贴图一起下载。</p>
+      <ul>
+        <li>为 RoboLab 的 <strong>38 项单臂任务</strong>各配置 5 组资产，生成 <strong>190 个场景</strong>，涵盖抽拉、按压、倾倒和布料操作。</li>
+        <li>在 Isaac Sim 中完成 230 次物体交互测试，检查关节行程、物体受力后的运动以及释放后的稳定性。</li>
+      </ul>
+      <p class="tech">URDF · PBR · RoboLab · Isaac Sim</p>
+      <details><summary>资产统计与场景检查 <span aria-hidden="true">＋</span></summary>
+        <p>目录按来源统计，包含 31,878 条关节物体记录、23,138 条刚体记录，以及场景、可变形物体和机器人模型。导入时检查模型路径和贴图依赖，并标记缺失文件。材质对照图展示了柜体和沙发床从 URDF 基础色切换到贴图后的效果。</p>
+        <p>场景测试直接对物体施加外力或驱动关节，观察能否拉出抽屉、按下按钮或倒出容器内的物品。视频同时展示每项任务的 5 组资产。</p>
+      </details>
+    </div>
+  </article>
+  <article class="project-row" id="skydive">
+    <div class="project-visual gallery">
+      <div class="video-shell">
+        <video id="video-skydive" muted playsinline controls preload="none" poster="assets/media/skydive-success.jpg" aria-label="AX211 拣货入筐 · 加速回放 0:42" src="assets/media/skydive-success.mp4"></video>
+        <span class="media-kind">Skydive 录屏</span>
+      </div>
+      <div class="media-caption">
+        <span>AX211 拣货入筐 · 加速回放 0:42</span>
+        <button type="button" data-expand="video-skydive" aria-label="放大 AX211 拣货入筐 · 加速回放 0:42">放大 ↗</button>
+      </div>
+      <div class="media-options" role="group" aria-label="Skydive 拣货演示切换">
+        <button type="button" data-media="skydive-success" aria-pressed="true">速览</button>
+        <button type="button" data-media="skydive-full" aria-pressed="false">全程</button>
+        <button type="button" data-media="three-views" aria-pressed="false">三视角</button>
+        <button type="button" data-media="wrist-view" aria-pressed="false">左腕</button>
+        <button type="button" data-media="warehouse-items" aria-pressed="false">商品</button>
+        <button type="button" data-media="warehouse-racks" aria-pressed="false">货架</button>
+      </div>
+    </div>
+    <div class="project-text">
+      <div class="project-title"><h4>Skydive 前置仓拣货</h4><span>AX211 · Isaac Sim</span></div>
+      <p>我在 Isaac Sim 中为 AX211 搭建了网页控制台。Skydive 根据头部和双腕相机的画面控制机器人，在仿真前置仓中找到指定的易拉罐，从货架上取出并放入篮筐。</p>
+      <ul>
+        <li>为测试 Skydive 如何根据画面选择动作，我移除了预设抓取、底盘自动就位和目标位置提示。机器人需要自行调整底盘位置、对准商品并控制夹爪开合。</li>
+        <li>早期测试中，夹爪曾在抵达篮筐上方前松开。我调整了左腕相机的位置和朝向，扩大可见区域。在同一初始姿态下，夹爪占左腕画面的比例从 <strong>39.9% 降至 3.7%</strong>。</li>
+      </ul>
+      <p class="tech">Skydive · AX211 · PhysX</p>
+      <details><summary>控制方式与视野测量 <span aria-hidden="true">＋</span></summary>
+        <p>控制台支持画面点选、航点和代码控制。点选时，PhysX 通过射线查询把像素坐标转换为场景坐标。三路相机同屏显示，便于对照商品、夹爪和篮筐的位置。</p>
+        <p>我将夹爪的三维模型投影到左腕相机的图像平面，按投影面积计算遮挡比例。「全程」保留了这次成功拣货的原速画面，约在 3 分 59 秒时可以看到夹爪松开。「商品」和「货架」展示团队根据实拍资料重建的模型与场景。</p>
+      </details>
+    </div>
+  </article>
+<article class="project-row" id="flow">
+  <div class="project-visual"><div class="video-shell"><video id="video-flow" muted loop playsinline controls preload="metadata" poster="assets/media/scene-flow.jpg" aria-label="ManiSkill · 场景点级运动可视化"><source src="assets/media/scene-flow.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-flow">ManiSkill · 场景点级运动可视化</span><button type="button" data-expand="video-flow" aria-label="放大Scene Flow & Object Flow演示">放大 ↗</button></div><div class="media-options" role="group" aria-label="Scene Flow &amp; Object Flow演示切换"><button type="button" data-media="scene-flow" data-target="video-flow" aria-pressed="true">Scene Flow</button><button type="button" data-media="object-flow" data-target="video-flow" aria-pressed="false">Object Flow</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>多平台仿真数据生产</h4><span>Scene Flow / Object Flow</span></div><p>面向具身模型训练，基于仿真生成 Scene Flow、Object Flow 等三维运动数据，覆盖不同机器人、操作任务与场景。</p><ul><li>适配 ManiSkill、RoboTwin、RoboCasa、LIBERO、RLBench，支持从官方轨迹和自有数据生成训练样本。</li><li>整理相机参数、物体位姿、深度、分割与几何数据，校验 OpenGL / OpenCV 坐标约定及三维运动真值。</li><li>统一数据格式并适配下游训练读取流程，支持跨平台数据生产与检查。</li></ul><p class="tech">Multimodal data · Camera geometry · Simulation benchmarks</p><details><summary>技术细节与演示说明 <span aria-hidden="true">＋</span></summary><p>Scene Flow 关注场景中三维点的运动，Object Flow 关注物体几何随位姿的变化。针对完整 mesh 与可见表面的差异，结合深度、分割和相机参数检查遮挡及点关联，并用坐标往返变换和投影结果定位异常。</p></details></div>
+</article>
+<article class="project-row" id="agents">
+  <div class="project-visual"><div class="video-shell"><video id="video-agents" muted loop playsinline controls preload="metadata" poster="assets/media/agent-stack-bowls.jpg" aria-label="Simulation Data Flywheel · 叠碗示例"><source src="assets/media/agent-stack-bowls.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-agents">Simulation Data Flywheel · 叠碗示例</span><button type="button" data-expand="video-agents" aria-label="放大Agent Harness仿真数据生成演示">放大 ↗</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>Agent Harness 仿真数据生成</h4><span>场景 → 任务 → 策略</span></div>
+  <p>围绕场景生成、任务构建与策略执行搭建三层流程，根据场景中的物体设计操作任务，再生成控制策略，在仿真中执行并验证任务结果。</p>
+  <ul><li><strong>场景生成：</strong>根据需求组织场景布局，适配 MuJoCo / robosuite 资产，处理尺寸、碰撞几何与定位信息；结合俯视图和渲染图检查摆放，调整物体位置与组合。</li>
+  <li><strong>任务构建：</strong>借鉴 RoboGen 的任务生成思路，根据场景已有物体及空间关系提出任务，以模板生成成功判据和参考策略；排除初始状态即成功、参考策略无法完成的任务。</li>
+  <li><strong>策略执行：</strong>将任务描述和 CaP-X 控制接口提供给 LLM，生成组合抓取、移动、夹爪开合等原语的 Python 策略，在仿真中执行并检查结果，支持叠放、收纳与关节物体操作。</li></ul>
+  <p class="tech">Scene generation · RoboGen · CaP-X · Task validation</p>
+  <details><summary>三层流程与叠碗示例 <span aria-hidden="true">＋</span></summary>
+  <p>场景层衔接 SAGE 场景输入与 RBSim 布局模块；任务层结合场景物体清单、尺寸和目标关系构建任务；执行层基于 CaP-X 的抓取、位姿查询、末端移动和夹爪控制接口运行策略。</p>
+  <p>以叠碗为例：从场景中选择操作碗与目标碗，确定叠放关系与成功判据，运行参考策略筛选任务，再由 LLM 生成抓取、搬运和放置代码，通过仿真执行检查目标是否完成。视频展示了叠碗策略的执行结果。</p>
+  </details></div>
+</article>
+<article class="project-row" id="sim2real">
+  <div class="project-visual"><div class="scene-picker"><label for="cosmos-scene">选择样例</label><select id="cosmos-scene" data-scene-select aria-controls="stage-video-sim2real"><option value="maniskill">ManiSkill · 抓取</option><option value="rlbench">RLBench · 开洗衣机</option><option value="robotwin">RoboTwin · 抓取滚筒</option><option value="metaworld">MetaWorld · 关闭抽屉</option><option value="robocasa">RoboCasa · 冰箱置物</option><option value="metafold">MetaFold · 衣物操作</option><option value="mikasa">Mikasa · 物体旋转</option></select></div><div class="video-shell"><video id="video-sim2real" muted loop playsinline controls preload="metadata" poster="assets/media/sim2real-generated.jpg" aria-label="Cosmos · 真实感生成结果"><source src="assets/media/sim2real-generated.mp4" type="video/mp4"></video><span class="media-kind">生成视频</span></div><div class="media-caption"><span id="caption-sim2real">Cosmos · 真实感生成结果</span><button type="button" data-expand="video-sim2real" aria-label="放大Sim2Real · 仿真视频真实感生成演示">放大 ↗</button></div><div class="media-options" role="group" aria-label="Sim2Real · 仿真视频真实感生成演示切换"><button type="button" data-media="sim2real-generated" data-variant="generated" data-target="video-sim2real" aria-pressed="true">生成结果</button><button type="button" data-media="sim2real-input" data-variant="input" data-target="video-sim2real" aria-pressed="false">仿真输入</button><button type="button" data-media="sim2real-depth" data-variant="control" data-target="video-sim2real" aria-pressed="false">深度控制</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>Cosmos 仿真视频合成</h4><span>生成式 Sim2Real</span></div><p>使用 Cosmos 等视频生成模型，将仿真视频转为更接近真实相机画面的合成视频，探索提高仿真训练数据的视觉保真度。</p><ul><li>从 7 个仿真平台选取一组固定样本，对照 Cosmos、MiniMax-H3 与 ControlDINO 等生成方案。</li><li>结合场景提示词、首帧外观参考与深度／边缘控制生成视频，并用光流、分割和 SE(3) 运动数据检查视觉质量与几何保持。</li></ul><p class="tech">Cosmos · Depth / Edge control · Video synthesis</p><details><summary>技术细节与演示说明 <span aria-hidden="true">＋</span></summary><p>选择场景后，可切换查看对应的 Cosmos 生成结果、原始仿真视频和控制信号。样例覆盖机械臂抓取、柜门／抽屉操作、冰箱置物及衣物操作等任务；RoboCasa 使用边缘控制，其余使用深度控制。新增样例结合场景提示词与 Gemini 生成首帧，采用实验性的首帧注入流程。视频展示生成效果，用于观察外观变化与几何保持。</p></details></div>
+</article>
+<article class="project-row" id="goal-rl">
+  <div class="project-visual"><div class="video-shell"><video id="video-goal-rl" muted loop playsinline controls preload="metadata" poster="assets/media/goal-rl-object02.jpg" aria-label="xArm7 + G2 · 多目标位姿策略回放"><source src="assets/media/goal-rl-object02.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-goal-rl" aria-live="polite">xArm7 + G2 · 多目标位姿策略回放</span><button type="button" data-expand="video-goal-rl" aria-label="放大xArm7 + G2 · 多目标位姿策略回放">放大 ↗</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>目标条件强化学习</h4><span>机械臂 · 夹爪 / 灵巧手</span></div>
+  <p>面向 Object Flow 的下层执行，开展机械臂与夹爪／灵巧手的目标条件策略训练，让机器人抓取物体并向指定目标位姿移动。</p>
+  <ul><li>采用 SAPG / PPO、LSTM 与非对称 Actor–Critic，结合并行探索和经验共享训练操作策略。</li><li>围绕抓取与位姿控制设计观测、动作和奖励，引入目标随机采样、观测噪声及延迟、外力扰动，训练策略对变化条件的适应能力。</li><li>衔接仿真环境搭建、策略训练、回放评测与推理适配，检查目标跟踪表现并迭代控制策略。</li></ul>
+  <p class="tech">Isaac Lab · SAPG / PPO · LSTM · Goal-conditioned RL</p>
+  <details><summary>演示说明 <span aria-hidden="true">＋</span></summary><p>视频展示 xArm7 与 G2 夹爪的目标位姿策略回放，保留目标坐标轴和误差读数，用于观察训练过程中的操作行为。</p></details></div>
+</article><p class="experience-note"><strong>运动规划与控制：</strong>使用 Pyroki、cuRobo、MPlib、Pinocchio 等运动学与规划工具，并在 Isaac Lab 中开展 MPPI 实验。</p>
+</div></section><section class="company" id="daimeng" aria-labelledby="daimeng-title"><div class="company-header"><div class="organization-mark brand-wordmark"><img src="assets/logos/daimeng.svg" class="monochrome" alt="Daimon Robotics 戴盟标志" decoding="async"></div><div><h3 id="daimeng-title">戴盟</h3><p class="company-role">仿真算法实习生</p></div><time>2025.02 — 2025.05</time></div>
+<div class="company-body"><article class="project-row" id="reconstruction">
+  <div class="project-visual"><div class="video-shell"><video id="video-reconstruction" muted loop playsinline controls preload="metadata" poster="assets/media/gaussian-stack.jpg" aria-label="重建办公桌 · 机械臂堆叠仿真"><source src="assets/media/gaussian-stack.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-reconstruction">重建办公桌 · 机械臂堆叠仿真</span><button type="button" data-expand="video-reconstruction" aria-label="放大3D Gaussian Splatting × Isaac Sim演示">放大 ↗</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>三维场景重建与仿真遥操作</h4><span>3DGS × Isaac Sim</span></div><p>使用 3DGRUT / Nerfstudio 重建办公场景，并将高斯场景接入 Isaac Sim，结合机器人与任务物体构建带有真实环境纹理的操作仿真。</p><ul><li>检查重建场景、机器人和任务物体的空间关系，在重建环境中运行并回放操作任务。</li><li>通过 ROS 2 接入外骨骼遥操作，实现网球、指挥等动作的仿真同步，用于 FAIR plus 2025 展示。</li></ul><p class="tech">3DGRUT · Nerfstudio · Isaac Sim · ROS 2</p><details><summary>演示说明 <span aria-hidden="true">＋</span></summary><p>视频来自入职前的面试作品集，展示重建办公桌场景中的机械臂堆叠仿真，用于补充场景重建经历。</p></details></div>
+</article>
+</div></section><section class="company" id="kuavi" aria-labelledby="kuavi-title"><div class="company-header"><div class="organization-mark brand-wordmark"><img src="assets/logos/kuavi.svg" class="monochrome" alt="DexForce 跨维智能标志" decoding="async"></div><div><h3 id="kuavi-title">跨维</h3><p class="company-role">具身智能仿真实习生</p></div><time>2024.09 — 2025.02</time></div>
+<div class="company-body"><article class="project-row" id="rdt">
+  <div class="project-visual"><div class="video-shell"><video id="video-rdt" muted loop playsinline controls preload="metadata" poster="assets/media/rdt-real2sim.jpg" aria-label="RDT · Real2Sim 与仿真数据扩增"><source src="assets/media/rdt-real2sim.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-rdt" aria-live="polite">RDT · Real2Sim 与仿真数据扩增</span><button type="button" data-expand="video-rdt" aria-label="放大RDT · Real2Sim 与仿真数据扩增">放大 ↗</button></div><div class="media-options" role="group" aria-label="RDT · Real2Sim 与仿真数据扩增素材切换"><button type="button" data-media="rdt-real2sim" data-target="video-rdt" aria-pressed="true">仿真回放</button><button type="button" data-media="rdt-materials" data-target="video-rdt" aria-pressed="false">材质变化</button><button type="button" data-media="rdt-segmentation" data-target="video-rdt" aria-pressed="false">语义分割</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>RDT 部署与 Real2Sim 数据扩增</h4><span>数据扩增 · 模型微调</span></div>
+  <p>部署 RDT，围绕真机遥操作数据建立 Real2Sim 迁移、仿真数据扩增与模型微调流程，在仿真中复现操作任务并生成不同视觉条件下的训练数据。</p>
+  <ul><li>将真机操作迁移到仿真场景，衔接机器人动作、任务物体与视觉数据，整理用于 RDT 训练和回放的数据流程。</li>
+  <li>通过光照、纹理、材质、物体形状及位置变化扩增场景；对操作物体、机器人本体与背景分别生成分割结果，再将背景替换为真实场景图像。</li>
+  <li>使用扩增数据微调 RDT，测试动作分块与视觉输入配置，并在仿真倒水任务中，用训练时未见过的瓶杯组合测试策略表现。</li></ul>
+  <p class="tech">RDT · Real2Sim · Domain randomization · Segmentation · Fine-tuning</p>
+  <details><summary>演示说明 <span aria-hidden="true">＋</span></summary><p>「仿真回放」展示双臂桌面任务与场景外观变化；「材质变化」对照同一场景的不同视觉条件；「语义分割」展示 RGB 与物体、机器人、背景的分割结果。选择上方按钮可逐项查看，并放大图片或视频。</p></details></div>
+</article>
+<article class="project-row" id="humanoid">
+  <div class="project-visual"><div class="video-shell"><video id="video-humanoid" muted loop playsinline controls preload="metadata" poster="assets/media/unitree-h1.jpg" aria-label="Unitree H1 · 运动策略回放"><source src="assets/media/unitree-h1.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-humanoid">Unitree H1 · 运动策略回放</span><button type="button" data-expand="video-humanoid" aria-label="放大Unitree H1 · 运动策略仿真演示">放大 ↗</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>H1 运动策略迁移与验证</h4><span>Sim-to-Sim · PPO</span></div><p>开展 H1 从 Isaac Gym 到其他仿真环境的策略迁移与验证，排查策略输入、动作尺度和机器人模型参数对运动行为的影响。</p><ul><li>适配 Dexsim 中的 PPO 代码与观测配置，通过单回合观测对比定位尺度、惯性等差异，参与在 Embodychain 中复现 H1 步态。</li></ul><p class="tech">Isaac Gym · PPO · Model adaptation</p><details><summary>演示说明 <span aria-hidden="true">＋</span></summary><p>视频展示 H1 在仿真中的运动过程，用于补充模型适配与策略验证经历。</p></details></div>
+</article>
+</div></section><section class="company" id="air" aria-labelledby="air-title"><div class="company-header"><div class="organization-mark brand-emblem"><img src="assets/logos/airs.png" class="" alt="AIRS 深圳市人工智能与机器人研究院标志" decoding="async"></div><div><h3 id="air-title">深圳市人工智能与机器人研究院</h3><p class="company-role">强化学习仿真实习生</p></div><time>2024.06 — 2024.09</time></div>
+<div class="company-body"><article class="project-row" id="logbot">
+  <div class="project-visual"><div class="video-shell"><video id="video-logbot" muted loop playsinline controls preload="metadata" poster="assets/media/airs-logbot.jpg" aria-label="AIRS · Logbot 特种机器人运动仿真"><source src="assets/media/airs-logbot.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-logbot" aria-live="polite">AIRS · Logbot 特种机器人运动仿真</span><button type="button" data-expand="video-logbot" aria-label="放大AIRS · Logbot 特种机器人运动仿真">放大 ↗</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>Logbot 特种机器人强化学习</h4><span>复杂接触 · 运动控制</span></div><p>面向进口木材集装箱缝隙检测场景，在 Isaac Gym 中搭建 Logbot 与原木地形仿真，开展复杂接触环境下的运动策略训练。</p><ul><li>搭建并行仿真环境，组织位置、姿态、接触力和深度点云等观测。</li><li>开展点云处理与 PPO 训练，检查策略收敛及仿真中的运动表现。</li></ul><p class="tech">Isaac Gym · PPO · Point clouds · Contact dynamics</p><details><summary>演示说明 <span aria-hidden="true">＋</span></summary><p>视频为面试作品集中的 0812 演示，展示 Logbot 特种机器人在 Isaac Gym 中的运动过程。</p></details></div>
+</article>
+</div></section><details class="experience-extra"><summary>补充演示 · 入职前的双臂桌面操作 <span aria-hidden="true">＋</span></summary><article class="project-row" id="manipulation">
+  <div class="project-visual"><div class="video-shell"><video id="video-manipulation" muted loop playsinline controls preload="metadata" poster="assets/media/rearrangement.jpg" aria-label="双臂桌面操作 · 多种场景外观"><source src="assets/media/rearrangement.mp4" type="video/mp4"></video><span class="media-kind">仿真演示</span></div><div class="media-caption"><span id="caption-manipulation">双臂桌面操作 · 多种场景外观</span><button type="button" data-expand="video-manipulation" aria-label="放大双臂桌面操作与场景变化演示">放大 ↗</button></div></div>
+  <div class="project-text"><div class="project-title"><h4>双臂桌面操作与场景变化</h4><span>操作仿真</span></div><p>在不同桌面材质、物体外观与光照下展示双臂桌面操作。通过场景和相机画面检查任务、资产与视觉观测的关系。</p><p class="tech">Bimanual manipulation · Scene variation</p><details><summary>技术细节与演示说明 <span aria-hidden="true">＋</span></summary><p>素材来自入职前的项目合集，展示碗盘与叉勺场景中的双臂操作片段。画面中的外观变化不单独证明域随机化训练方法或策略泛化成功率。</p></details></div>
+</article></details>
+</section>
+<section id="publications" class="section" aria-labelledby="publications-title"><h2 id="publications-title">Publications <span>论文</span></h2><article class="publication"><h3><a href="https://arxiv.org/abs/2610.39278" target="_blank" rel="noopener noreferrer">WorldFlow: Joint Video and 3D Motion Prediction via Large-Scale Pretraining</a></h3><p class="status">arXiv 预印本 · 2026</p><p class="authors"><strong>Jiajin Wu</strong> · 共同作者</p><p class="paper-note">联合预测未来视频与三维运动轨迹的世界模型研究。我的相关工程工作聚焦仿真数据生产、几何真值与多平台适配。</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.39278" target="_blank" rel="noopener noreferrer">Paper ↗</a><a href="https://roboscience-ai.github.io/worldflow-page/" target="_blank" rel="noopener noreferrer">Project page ↗</a><a href="https://github.com/roboscience-ai/worldflow" target="_blank" rel="noopener noreferrer">Code ↗</a></div></article></section>
+<section id="skills" class="section skills" aria-labelledby="skills-title"><h2 id="skills-title">Skills <span>技术技能</span></h2><dl><div><dt>仿真与数据</dt><dd>Isaac Sim / Lab / Gym · ManiSkill · RoboTwin · RoboCasa · LIBERO · RLBench · Scene Flow / Object Flow</dd></div><div><dt>资产与场景</dt><dd>USD / USDZ · URDF · PBR 材质 · 参数化建模 · 关节与碰撞体配置 · PhysX 接触测试</dd></div><div><dt>生成与学习</dt><dd>Agent Harness · Cosmos · 3DGS / 3DGRUT · RDT · SAPG / PPO · LSTM · Goal-conditioned RL</dd></div><div><dt>运动规划</dt><dd>Pyroki · cuRobo · MPlib · Pinocchio · MPPI</dd></div><div><dt>工程实践</dt><dd>Python · ROS 2 · 三维场景与机器人资产接入 · 坐标系校验 · 数据规范 · 训练与评测</dd></div></dl></section>
+<footer><span>© 2026 吴家锦 · Jiajin Wu</span><a href="mailto:wujiajin9988@163.com">联系我 ↗</a><a href="#about">回到顶部 ↑</a></footer>
+</main>
+<dialog id="video-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><h2 id="dialog-title">项目演示</h2><button type="button" id="dialog-close" aria-label="关闭演示">关闭 ×</button></div><video id="dialog-video" controls playsinline muted></video><img id="dialog-image" alt="" hidden><p id="dialog-note"></p></dialog>
+<noscript><p class="noscript">视频可直接播放；开启 JavaScript 可使用主题切换、演示切换和放大观看。</p></noscript>
+</body></html>
