@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#2856d7"/><path d="m10 20 6 25 7-20 7 20 6-25m7 0h10v19q0 9-10 5" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>吴家锦的眨眼机器人</title>
+  <g transform="rotate(-8 16 18) translate(0 0.75)">
+    <rect y="14" width="32" height="10" rx="3" fill="#3269ff"/>
+    <path d="M14 10 V5 H23" fill="none" stroke="#3269ff" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="3" y="8" width="26" height="21" rx="8" fill="#3977ff"/>
+    <rect x="4.5" y="10.5" width="22.5" height="15.5" rx="6" fill="#0b1e4a"/>
+    <path d="M10 16 V20 M21 16 L17.5 18 L21 20" fill="none" stroke="#86fff4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M23 0 L27.5 2.3 V7.7 L23 10 L18.5 7.7 V2.3 Z" fill="#ffad0d"/>
+  <path d="M23 0 L27.5 2.3 L23 4.6 L18.5 2.3 Z" fill="#ffe375"/>
+  <path d="M27.5 2.3 L23 4.6 V10 L27.5 7.7 Z" fill="#ff7626"/>
+</svg>
